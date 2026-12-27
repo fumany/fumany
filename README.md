@@ -2,6 +2,10 @@
 
 Cybersecurity professional with over 7 years of experience spanning ICT, healthcare, and information security. Master of Engineering in Internetworking, with experience in risk assessment, network security, and technical support in regulated environments.
 
+## Projects
+
+**[Enterprise + OT Network Security Lab](https://github.com/fumany/enterprise-ot-security-lab)** — Local Docker Compose lab for Purdue-style IT/OT segmentation: five-zone topology, FRRouting OSPF, default-deny nftables, Modbus TCP PLC/HMI path, Suricata IDS, FortiGate 7.6 reference config, and automated allow/deny verification. Runs on Apple Silicon and Linux with no cloud dependencies.
+
 ## Skills
 
 **Security and networking:** Risk assessment, network monitoring and logging (SIEM), threat detection, Wireshark, firewall administration, Cisco, Meraki, IPSec VPNs, MITRE ATT&CK, TCP/IP, DNS, DHCP, VLANs, routing and switching.
