@@ -2,11 +2,22 @@
 
 Cybersecurity professional with over 7 years of experience spanning ICT, healthcare, and information security. Master of Engineering in Internetworking, with experience in risk assessment, network security, and technical support in regulated environments.
 
+## Languages & scripting
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PLC programming](https://img.shields.io/badge/PLC_programming-555555?style=for-the-badge)
+
+## Featured project
+
+[Enterprise + OT Network Security Lab](https://github.com/fumany/enterprise-ot-security-lab) — A Docker-based lab for enterprise and operational technology networking, with segmented zones, firewall rules and tests. The repository uses Python, shell, Dockerfile and Makefile.
+
 ## Skills
 
 **Security and networking:** Risk assessment, network monitoring and logging (SIEM), threat detection, Wireshark, firewall administration, Cisco, Meraki, IPSec VPNs, MITRE ATT&CK, TCP/IP, DNS, DHCP, VLANs, routing and switching.
 
-**Languages:** C, C++, Python, Bash scripting, PLC.
 
 **Systems and tools:** Windows, macOS, Linux, Cisco IOS, Microsoft 365, Active Directory, Autotask, Datto RMM, FortiClient, SentinelOne.
 
